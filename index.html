@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nova Initia // Neural Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="glow-bg"></div>
+    
+    <main id="portal-hull">
+        <header id="hud-telemetry">
+            <span class="teal-glow" id="hud-time">08:14 AM // 74°F CLEAR</span>
+            <span class="system-label">STATUS: BETA_SEQUENCE_ACTIVE</span>
+        </header>
+
+        <section id="hero">
+            <h1 class="glitch" data-text="NOVA INITIA">NOVA INITIA</h1>
+            <p class="sub-text">SINGULARITY MADE EASY. THE AI-FIRST BROWSER FOR THE NEXT GENERATION.</p>
+        </section>
+
+        <div id="action-center">
+            <!-- DIRECT GITHUB SIGNAL - INSTANT DOWNLOAD -->
+            <a href="https://github.com/Cdhawk1983/Nova-Initia-Browser-Project/releases/download/untagged-8308e565ca24791b56ef/Nova.Initia.exe" class="download-btn">
+                <span class="btn-icon">◎</span> 
+                INITIATE DOWNLOAD [BETA v1.2]
+            </a>
+            <p id="file-telemetry">WINDOWS 10+ // 90MB // SH256 ENCRYPTED</p>
+        </div>
+
+        <footer id="bridge-footer">
+            <div class="footer-block">
+                <span>USER_ACCESS: PUBLIC</span>
+                <span>PDT // AMERICA</span>
+            </div>
+            <div class="footer-block align-right">
+                <span>SAT JUN 06 2026</span>
+                <span>CLOUD BRIDGE: SECURE</span>
+            </div>
+        </footer>
+    </main>
+
+    <script>
+        function updateHUD() {
+            const now = new Date();
+            const time = now.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+            document.getElementById('hud-time').innerText = `${time} // 74°F CLEAR`;
+        }
+        setInterval(updateHUD, 1000);
+        updateHUD(); 
+    </script>
+</body>
+</html>

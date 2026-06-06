@@ -1,0 +1,90 @@
+:root {
+    --obsidian: #050505;
+    --teal: #00ffcc;
+    --silver: #e0e0e0;
+    --uv-glow: rgba(138, 43, 226, 0.4);
+}
+
+body {
+    background: var(--obsidian);
+    color: var(--silver);
+    font-family: 'JetBrains Mono', monospace;
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+#glow-bg {
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    background: var(--uv-glow);
+    filter: blur(150px);
+    z-index: 0;
+}
+
+#portal-hull {
+    width: 900px;
+    height: 550px;
+    background: rgba(10, 10, 10, 0.7);
+    backdrop-filter: blur(40px);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 4px; /* Industrial sharp edges */
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    z-index: 1;
+}
+
+#hud-telemetry {
+    display: flex;
+    justify-content: space-between;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.teal-glow { color: var(--teal); text-shadow: 0 0 10px var(--teal); }
+
+#hero { text-align: center; margin-top: 40px; }
+
+h1 { font-size: 48px; letter-spacing: 12px; margin: 0; }
+
+.sub-text { font-size: 10px; opacity: 0.5; letter-spacing: 4px; margin-top: 15px; }
+
+#action-center { text-align: center; }
+
+.download-btn {
+    display: inline-block;
+    padding: 15px 40px;
+    border: 1px solid var(--teal);
+    color: var(--teal);
+    text-decoration: none;
+    font-size: 12px;
+    letter-spacing: 2px;
+    transition: 0.3s;
+    background: rgba(0, 255, 204, 0.05);
+}
+
+.download-btn:hover {
+    background: var(--teal);
+    color: #000;
+    box-shadow: 0 0 30px var(--teal);
+}
+
+#file-telemetry { font-size: 8px; opacity: 0.3; margin-top: 15px; }
+
+#bridge-footer {
+    display: flex;
+    justify-content: space-between;
+    font-size: 8px;
+    opacity: 0.5;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    padding-top: 20px;
+}
+
+.footer-block { display: flex; flex-direction: column; gap: 5px; }
+.align-right { text-align: right; }
